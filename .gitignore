@@ -1,0 +1,4 @@
+*.o
+game.*
+cd/0.bin
+debug.txt
